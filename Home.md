@@ -3,4 +3,4 @@ The AdkHistoryGIS is a specific implementation of the more general idea of a for
 Assets stored in this repository include:
 * Quantum GIS (qGIS) Projects and scripts: The primary GIS software used is [qGIS](http://www.qgis.org/en/site/).
 * Data management Scripts: Data is stored in PostGIS, Sqlite, Shapefiles and KML. The scripts used to manage, transform and analyze these data are the center piece of the project.  
-* Project Management Scripts: Scripts to assist with the management of files and additional data assets (images, video, GPS datasets, etc.)
+* Project Management and acquisition Scripts: Scripts to assist with the management of files and additional data assets (basemap tiles, images, video, GPS datasets, etc.)
